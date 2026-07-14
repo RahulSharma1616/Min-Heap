@@ -59,13 +59,13 @@ A generic heap implementation that supports both **Min Heap** and **Max Heap** u
 #### Min Heap
 
 ```js
-(a, b) => a - b
+(a, b) => a - b;
 ```
 
 #### Max Heap
 
 ```js
-(a, b) => b - a
+(a, b) => b - a;
 ```
 
 ### Features
@@ -98,13 +98,53 @@ Max Heap → Kth Smallest Element
 ### Complexity
 
 | Operation | Time Complexity |
-|------------|----------------|
-| Insert | O(log n) |
-| Remove | O(log n) |
-| Peek | O(1) |
-| Heapify | O(n) |
+| --------- | --------------- |
+| Insert    | O(log n)        |
+| Remove    | O(log n)        |
+| Peek      | O(1)            |
+| Heapify   | O(n)            |
 
 ---
+
+## 3. Binary Search in JS
+
+**Source** `./src/binarySearch.js`
+
+Binary Search implement on arrays with already sorted elements in increasing order.
+
+### Complexity
+
+### Iterative approach
+
+- **Time Complexity:** `O(log n)`
+- **Space Complexity:** `O(1)`
+
+### Test Cases
+
+```bash
+npm test -- .\test\binarySearch.test.js
+```
+
+### Reference
+
+https://www.geeksforgeeks.org/dsa/binary-search/
+
+---
+
+## 4. Max Sum in Sub Array using Sliding Window
+
+#### Source `./src/sliding-window.js`
+
+Iterative approach to calculate sum in a sliding window of specified size.
+
+### Complexity
+
+- **Time Complexity:** `O(log n)`
+- **Space Complexity:** `O(1)`
+
+### Reference
+
+https://www.geeksforgeeks.org/dsa/window-sliding-technique/
 
 ## Running All Tests
 
