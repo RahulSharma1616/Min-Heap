@@ -1,6 +1,6 @@
-# Top 11 Algorithms in JavaScript with Jest Test Cases
+# Top 11 Algorithm Patterns in JavaScript with Jest Test Cases
 
-This repository contains implementations of popular algorithms and data structures in **JavaScript**, along with comprehensive **Jest** test cases.
+This repository contains implementations of 11 patterns that triggers 11 algorithms and data structures in **JavaScript**, along with comprehensive **Jest** test cases.
 
 ## Project Structure
 
