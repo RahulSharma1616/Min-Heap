@@ -146,6 +146,47 @@ Iterative approach to calculate sum in a sliding window of specified size.
 
 https://www.geeksforgeeks.org/dsa/window-sliding-technique/
 
+## 5. All Combinations of size r on elements in an Array
+
+#### Source `./src/allCombination.js`
+
+Used Backtracking to check all combinations.
+
+### Complexity
+
+- **Time Complexity:** `O(nCr * r)`
+- **Space Complexity:** `O(r)`
+
+### Reference
+
+https://www.geeksforgeeks.org/dsa/print-all-possible-combinations-of-r-elements-in-a-given-array-of-size-n/#u-2
+
+## 6. Min Cost Path With top and down Move
+
+#### Source `./src/minCostWithDownAndRightMove.js`
+
+Used Dynamic Programming to calculate the path.
+
+### Complexity
+
+- **Time Complexity:** `O(m * n)`
+- **Space Complexity:** `O(n)`
+
+## 7. Min Cost Path With top, down and diagonal Move
+
+#### Source `./src/minCost.js`
+
+Used Dynamic Programming to calculate the path.
+
+### Complexity
+
+- **Time Complexity:** `O(m * n)`
+- **Space Complexity:** `O(n)`
+
+### Reference
+
+https://www.geeksforgeeks.org/dsa/min-cost-path-dp-6/#expected-approach-using-space-optimized-dp-om-n-time-and-on-space
+
 ## Running All Tests
 
 ```bash
